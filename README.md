@@ -19,16 +19,24 @@ A public-facing donation page for a creator/project built on the **Stellar Testn
 ## Screenshots
 
 ### Wallet Connected State
-![Wallet Connected](screenshots/connected.png)
+![Wallet Connected](screenshots/connected.svg)
+
+*Freighter wallet connected, recipient address visible, QR code displayed, recent tips sidebar*
 
 ### Balance Display
-![Balance Display](screenshots/balance.png)
+![Balance Display](screenshots/balance.svg)
 
-### Successful Transaction
-![Successful Transaction](screenshots/transaction-success.png)
+*Connected wallet showing 1,250.00 XLM balance with quick-tip presets and custom amount field*
+
+### Successful Testnet Transaction
+![Successful Transaction](screenshots/transaction-success.svg)
+
+*Transaction confirmation showing "Tip sent! 10 XLM" with transaction hash linked to Stellar Expert*
 
 ### Transaction Result
-![Transaction Result](screenshots/transaction-result.png)
+![Transaction Result](screenshots/transaction-result.svg)
+
+*Close-up of the transaction result panel: ✅ status, amount, hash with explorer link, and thank-you message*
 
 ## Tech Stack
 
